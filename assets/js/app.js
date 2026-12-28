@@ -6,7 +6,7 @@ document.addEventListener('alpine:init', () => {
   // Global App Configuration Store
   Alpine.store('app', {
     darkMode: localStorage.getItem('presensi_dark_mode') === 'true',
-    apiUrl: 'https://script.google.com/macros/s/AKfycbyjOT9BSW9ShjiAJfDxPB0lKFTrisKdEYHb8sMaz_8aselQa0f3W-Vl1MFd1WPo7wvFxQ/exec', // Google Apps Script URL
+    apiUrl: 'https://script.google.com/macros/s/AKfycbxmmaMd-a2y6wqh0osw29TAXtJzXeaboLrE9Hpx6PHUL1eoUiSDkaoj0Nk0J91dklFx/exec', // Google Apps Script URL
     isMockMode: false,
     isOnline: navigator.onLine,
 
